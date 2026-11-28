@@ -85,11 +85,11 @@ Install packages matching `pyproject.toml`:
 ```bash
 # Core API & CPU PyTorch
 pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.6"
-pip install fastapi>=0.136.3 uvicorn>=0.48.0 joblib>=1.5.3 numpy>=2.0 pandas>=3.0.3 scikit-learn>=1.5.0 spacy>=3.8.13 transformers>=4.46
+pip install "fastapi>=0.136.3" "uvicorn>=0.48.0" "joblib>=1.5.3" "numpy>=2.0" "pandas>=3.0.3" "scikit-learn>=1.5.0" "spacy>=3.8.13" "transformers>=4.46"
 pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 
 # UI, Dev, Notebooks
-pip install streamlit>=1.57.0 requests>=2.32 pytest>=8.3 httpx>=0.27 ruff>=0.8 jupyterlab ipykernel
+pip install "streamlit>=1.57.0" "requests>=2.32" "pytest>=8.3" "httpx>=0.27" "ruff>=0.8" jupyterlab ipykernel
 ```
 
 ---

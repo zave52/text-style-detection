@@ -39,10 +39,10 @@ The architectural distinction is between jointly learning a representation and s
 | Aspect | Classical ML in Original Repository | Deep Learning in Current System |
 |---|---|---|
 | Text representation | TF-IDF calculates word and n-gram frequencies; spaCy averages static vectors | Encoder learns task-specific representations during optimization; DistilBERT initializes from pretrained transformer weights |
-| Word order and context | N-grams capture local order within a sliding window; vector averaging discards order completely | CNN extracts local n-gram filters, BiLSTM reads bidirectionally with attention, DistilBERT uses self-attention across full sequences |
+| Word order and context | N-grams capture local order within a sliding window; vector averaging discards order completely | CNN extracts local n-gram filters, BiLSTM reads bidirectionally with attention, DistilBERT uses self-attention within the configured sequence limit |
 | Task dependency | Separate, unlinked models for style and tone | Hard parameter sharing: one shared sentence representation with dual classification heads |
 | Sample efficiency | TF-IDF + LinearSVC performs well even on small datasets (~1000 samples) | Training from scratch requires careful regularization; transfer learning (DistilBERT) leverages pretrained language priors |
-| Computational requirements | Extremely fast CPU training and sub-millisecond inference | Computationally heavier training; inference remains CPU-friendly (5-60 ms) |
+| Computational requirements | Lightweight CPU training and inference | Computationally heavier training; inference remains CPU-compatible |
 
 ## 3. Reported Classical Model Results
 

@@ -60,7 +60,7 @@ BiLSTM processes sequential tokens in both directions, combining contextual hidd
 DistilBERT leverages a pre-trained transformer encoder (`distilbert-base-cased`):
 
 - **Tokenizer:** Subword WordPiece tokenizer preserving case, adding `[CLS]` and `[SEP]` special tokens.
-- **Transformer Encoder:** 6 layers, 12 attention heads, 768 hidden dimension. Fine-tuned with lower learning rate ($2 \times 10^{-5}$) for encoder and higher rate ($10^{-3}$) for heads.
+- **Transformer Encoder:** 6 layers, 12 attention heads, 768 hidden dimension. Fine-tuned with lower learning rate ($2 \times 10^{-5}$) for encoder and higher rate ($10^{-4}$) for heads.
 - **Pooling:** Extracts the pooled representation corresponding to the first `[CLS]` token from the final hidden layer.
 - **Pre-Classifier:** Linear layer ($768 \to 768$) with ReLU activation and 0.2 dropout.
 - **Independent Task Heads:** Linear projections ($768 \to 5$) for style and tone.

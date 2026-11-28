@@ -140,7 +140,7 @@ The script generates a comprehensive report directory:
   - `comparison.csv`: Summary table comparing models across accuracy, macro F1, weighted F1, joint accuracy, and ECE.
   - `comparison.json`, `comparison.md`: Machine-readable and formatted summaries.
   - `recurring_errors.csv`: Analysis of test samples consistently misclassified across models.
-- Per-model subdirectories (`<output>/<model>/`):
+- Per-model subdirectories (e.g., `<output>/01_distilbert/`):
   - `metrics.json`: Detailed numeric metrics for both style and tone tasks.
   - `predictions.csv`: Row-by-row predicted and true labels with calibrated probabilities.
   - `errors.csv`, `high_confidence_errors.csv`, `business_formal_errors.csv`: Filtered error slices.
