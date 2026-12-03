@@ -1,6 +1,6 @@
 # Approach 2 — spaCy Embeddings + MultiOutputClassifier
 
-> 📓 **Notebook:** `embedding_models_03.ipynb`
+> 📓 **Notebook:** `notebooks/legacy/spacy_embeddings_svm_rf.ipynb`
 
 This approach replaces sparse TF-IDF vectors with dense pre-trained word embeddings and uses a `MultiOutputClassifier` to predict **both** style and tone simultaneously.
 
