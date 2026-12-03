@@ -1,6 +1,6 @@
 # Approach 1 — TF-IDF + LinearSVC
 
-> 📓 **Notebook:** `modelling_02.ipynb`
+> 📓 **Notebook:** `notebooks/legacy/tfidf_linearsvc.ipynb`
 
 This approach trains two independent classifiers — one for **style** and one for **tone** — using sparse TF-IDF features and a linear SVM.
 
@@ -196,4 +196,4 @@ prediction = model.predict(["your preprocessed text here"])
 ```
 
 !!! warning "Not committed to git"
-    The `.joblib` model files are excluded from version control via `.gitignore`. To obtain them, run the `modelling_02.ipynb` notebook.
+    The `.joblib` model files are excluded from version control via `.gitignore`. To obtain them, run the `notebooks/legacy/tfidf_linearsvc.ipynb` notebook.

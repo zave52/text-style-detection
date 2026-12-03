@@ -30,9 +30,9 @@ Inside Jupyter, select the kernel **Python 3.13 (text-style-detection)**.
 
 ### Historical Baseline Notebooks
 
-Two root notebooks are retained as historical references:
-- `modelling_02.ipynb`: TF-IDF + LinearSVC classical baseline.
-- `embedding_models_03.ipynb`: spaCy `en_core_web_md` word vector averaging + SVM/RandomForest multi-output baseline.
+Two notebooks in `notebooks/legacy/` are retained as historical references:
+- `tfidf_linearsvc.ipynb`: TF-IDF + LinearSVC classical baseline.
+- `spacy_embeddings_svm_rf.ipynb`: spaCy `en_core_web_md` word vector averaging + SVM/RandomForest multi-output baseline.
 
 ---
 

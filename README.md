@@ -33,7 +33,7 @@ The raw corpus has 1000 messages. The audited dataset excludes two conflicting r
 
 The three-stage research workflow is in [`notebooks/`](notebooks/): [exploratory analysis](notebooks/01_exploratory_data_analysis.ipynb), [data preparation and model design](notebooks/02_data_preparation_and_model_design.ipynb), and [training and evaluation results](notebooks/03_training_and_evaluation.ipynb). Each notebook initializes its own imports and paths. The results notebook reads saved experiment and evaluation files by default; its example training command is optional and does not change the active model registry.
 
-The root-level `modelling_02.ipynb` and `embedding_models_03.ipynb` are retained as historical classical-model experiments referenced by the modeling documentation.
+The historical classical-model experiments referenced by the modeling documentation are kept in [`notebooks/legacy/`](notebooks/legacy/): [TF-IDF + LinearSVC](notebooks/legacy/tfidf_linearsvc.ipynb) and [spaCy embeddings + SVM/Random Forest](notebooks/legacy/spacy_embeddings_svm_rf.ipynb).
 
 ## Local setup
 
@@ -147,7 +147,7 @@ Invalid bodies, whitespace-only input, oversized messages, and invalid batch siz
 | `artifacts/` | Local trained bundles and active registry, mounted for inference |
 | `dataset/`, `data/prepared/`, `reports/` | Raw corpus, prepared splits, and analysis |
 | `notebooks/` | Three-stage research notebook workflow |
-| `app/ml.py`, `modelling_02.ipynb`, `embedding_models_03.ipynb` | Historical classical models |
+| `app/ml.py`, `notebooks/legacy/` | Historical classical models |
 
 ## Verification and documentation
 

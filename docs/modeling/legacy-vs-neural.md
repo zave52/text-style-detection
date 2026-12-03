@@ -146,7 +146,7 @@ The existing `scripts.evaluate` command verifies and compares neural bundles. A 
 
 ## Sources and Reproducibility
 
-The classical implementation was checked at commit `0acde78c0242ce6c0898600433a95d71ede231e9`, and the published DL experiment at `6a63ac9d2c7a82a2c71cb43544b09924778dad03`. The links below are pinned to those snapshots.
+The classical implementation was checked at commit `0acde78c0242ce6c0898600433a95d71ede231e9`, and the published DL experiment at `6a63ac9d2c7a82a2c71cb43544b09924778dad03`. The links below are pinned to those snapshots. In the current repository the two classical notebooks live in `notebooks/legacy/` as `tfidf_linearsvc.ipynb` and `spacy_embeddings_svm_rf.ipynb`; the cell numbers quoted on this page refer to the pinned snapshots.
 
 1. [TF-IDF notebook: split code, GridSearchCV, and saved results](https://github.com/zave52/text-style-detection/blob/0acde78c0242ce6c0898600433a95d71ede231e9/modelling_02.ipynb).
 2. [spaCy notebook: vectorizer, holdout, CV, and final training on all data](https://github.com/zave52/text-style-detection/blob/0acde78c0242ce6c0898600433a95d71ede231e9/embedding_models_03.ipynb).
